@@ -5,4 +5,4 @@ In terminal, follow these steps:
 4. Execute script to build the database structure and load the test data:  Enter `\i /<<PATHTO>>/CMPE172Project/test_dat/employees.sql`.
 5. Done.
 
-(Disclaimer:  this works on Mac/Linus.  If using windows... I _think_ everything stated should still work... the only difference would be the paths being used.)
+(Disclaimer:  this works on Mac/Linux.  If using windows... I _think_ everything stated should still work... the only difference would be the paths being used.)
