@@ -8,7 +8,7 @@ In terminal, follow these steps:
 * WINDOWS: `psql djangoapp django` .  Enter password `se172fun`.
 4. Execute script to build the database structure and load the test data:  
 * BASH: Enter `\i /<<PATHTO>>/CMPE172Project/test_dat/employees.sql`.
-* WINDOWS: Enter `\i 'C:\\<<PATHTO>>\\CMPE172Project\\postgres_config.sql'`.
+* WINDOWS: Enter `\i 'C:\\<<PATHTO>>\\CMPE172Project\\test_dat\\employees.sql'`.
 5. Done.
 
 (Disclaimer:  this works on Mac/Linux.  If using windows... I _think_ everything stated should still work... the only difference would be the paths being used.)
